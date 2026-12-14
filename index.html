@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MAMIN &mdash; Home of MIMA Airport, Hawaimin &amp; Teximac</title>
+<title>M&amp;M Air &mdash; MIMA Airport, Hawaimin &amp; Teximac | A Mamin Company</title>
 
 <!-- Favicons -->
 <link rel="icon" type="image/x-icon" href="favicon.ico">
@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Mamin">
+<meta name="apple-mobile-web-app-title" content="M&amp;M Air">
 
 <!-- Edge / Windows tile -->
 <meta name="msapplication-TileImage" content="mstile-150x150.png">
@@ -73,6 +73,8 @@
     margin-right:auto;
     padding:6px 4px;
   }
+  a.brand{ text-decoration:none; }
+  .brand .parent{ font-size:0.7rem; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; opacity:0.75; margin-left:4px; }
   .brand .plane{
     display:inline-block;
     transform:rotate(45deg);
@@ -343,8 +345,9 @@
 <div id="lockScreen">
   <div class="lock-box">
     <div class="plane">&#9992;</div>
-    <h2>Mamin</h2>
+    <h2>M&amp;M Air</h2>
     <p>Enter the password to enter the site.</p>
+    <p style="margin-top:-10px;"><a href="https://macman000.github.io/Mamin/" style="color:var(--mamin-blue);font-weight:700;">&larr; Back to Mamin</a></p>
     <input type="password" id="passwordInput" placeholder="Password" autocomplete="off">
     <button onclick="checkPassword()">Enter</button>
     <div class="lock-error" id="lockError"></div>
@@ -352,8 +355,8 @@
 </div>
 
 <nav class="ticket-nav">
-  <div class="brand"><span class="plane">&#9992;</span> MAMIN</div>
-  <button class="tab active" data-page="home" onclick="showPage('home',this)">Mamin</button>
+  <a class="brand" href="https://macman000.github.io/Mamin/" title="Back to Mamin"><span class="plane">&#9992;</span> M&amp;M AIR<span class="parent">by Mamin</span></a>
+  <button class="tab active" data-page="home" onclick="showPage('home',this)">M&amp;M Air</button>
   <button class="tab airport" data-page="airport" onclick="showPage('airport',this)">MIMA Airport</button>
   <button class="tab hawaimin" data-page="hawaimin" onclick="showPage('hawaimin',this)">Hawaimin</button>
   <button class="tab teximac" data-page="teximac" onclick="showPage('teximac',this)">Teximac</button>
@@ -364,16 +367,16 @@
 <div id="home" class="page visible">
   <section>
     <div class="hero">
-      <div class="code">MAMIN HQ</div>
-      <div class="eyebrow" style="color:white;">The Mamin Company</div>
+      <div class="code">M&amp;M AIR</div>
+      <div class="eyebrow" style="color:white;">A Mamin Company</div>
       <h1>Owning the skies, one gate at a time.</h1>
-      <p class="tagline" style="color:white; opacity:0.95;">Mamin is the parent company behind M.I.M.A Airport and two airlines, Hawaimin and Teximac. Pick a page below to explore.</p>
+      <p class="tagline" style="color:white; opacity:0.95;">M&amp;M Air runs M.I.M.A Airport and two airlines, Hawaimin and Teximac. Pick a page below to explore.</p>
     </div>
 
     <div class="brand-grid">
       <button class="brand-card airport" onclick="showPage('airport', document.querySelector('.tab.airport'))">
         <h3>M.I.M.A Airport</h3>
-        <p>Mamin's home airport &mdash; gates, runways, and departure boards.</p>
+        <p>M&amp;M Air's home airport &mdash; gates, runways, and departure boards.</p>
       </button>
       <button class="brand-card hawaimin" onclick="showPage('hawaimin', document.querySelector('.tab.hawaimin'))">
         <h3>Hawaimin</h3>
@@ -389,7 +392,7 @@
       <div class="stat"><div class="num">2</div><div class="lbl">Airlines</div></div>
       <div class="stat"><div class="num">1</div><div class="lbl">Airport</div></div>
       <div class="stat"><div class="num">4</div><div class="lbl">Gates at MIMA</div></div>
-      <div class="stat"><div class="num">100%</div><div class="lbl">Owned by Mamin</div></div>
+      <div class="stat"><div class="num">&hearts;</div><div class="lbl">A Mamin Company</div></div>
     </div>
   </section>
 </div>
@@ -401,7 +404,7 @@
       <div class="code">MIMA</div>
       <div class="eyebrow" style="color:white;">Mamin International Airport</div>
       <h1>M.I.M.A Airport</h1>
-      <p class="tagline" style="color:white; opacity:0.95;">The one and only airport owned by Mamin. Home base for both Hawaimin and Teximac.</p>
+      <p class="tagline" style="color:white; opacity:0.95;">The one and only airport run by M&amp;M Air. Home base for both Hawaimin and Teximac.</p>
     </div>
 
     <h2>Departure Board</h2>
@@ -430,7 +433,7 @@
   <section>
     <div class="hero">
       <div class="code">HM</div>
-      <div class="eyebrow" style="color:white;">A Mamin Airline</div>
+      <div class="eyebrow" style="color:white;">An M&amp;M Air Airline</div>
       <h1>Hawaimin</h1>
       <p class="tagline" style="color:white; opacity:0.95;">Pink, green &amp; blue skies. Hawaimin flies the sunniest, most tropical routes out of MIMA.</p>
     </div>
@@ -464,7 +467,7 @@
   <section>
     <div class="hero">
       <div class="code">TX</div>
-      <div class="eyebrow" style="color:white;">A Mamin Airline</div>
+      <div class="eyebrow" style="color:white;">An M&amp;M Air Airline</div>
       <h1>Teximac</h1>
       <p class="tagline" style="color:white; opacity:0.95;">Flying strong in Northwest Green. Teximac covers the wide open, cross-country routes out of MIMA.</p>
     </div>
@@ -493,7 +496,7 @@
   </section>
 </div>
 
-<footer>&copy; Mamin Company &mdash; MIMA Airport &middot; Hawaimin &middot; Teximac</footer>
+<footer>&copy; M&amp;M Air &mdash; MIMA Airport &middot; Hawaimin &middot; Teximac<br>Part of <a href="https://macman000.github.io/Mamin/" style="color:inherit;font-weight:700;">Mamin</a> &middot; Sister site: <a href="https://macman000.github.io/m-and-m-lounge/" style="color:inherit;font-weight:700;">M&amp;M Lounge</a></footer>
 
 <!-- ================= CONTACT US ================= -->
 <div id="contact" class="page">
@@ -502,7 +505,7 @@
       <div class="code">HELP</div>
       <div class="eyebrow" style="color:white;">Get In Touch</div>
       <h1>Contact Us</h1>
-      <p class="tagline" style="color:white; opacity:0.95;">Questions about Mamin, MIMA Airport, Hawaimin, or Teximac? Give us a call.</p>
+      <p class="tagline" style="color:white; opacity:0.95;">Questions about M&amp;M Air, MIMA Airport, Hawaimin, or Teximac? Give us a call.</p>
     </div>
 
     <div class="contact-card">

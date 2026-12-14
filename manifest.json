@@ -1,7 +1,7 @@
 {
-  "name": "Mamin",
-  "short_name": "Mamin",
-  "description": "Mamin",
+  "name": "M&M Air",
+  "short_name": "M&M Air",
+  "description": "M&M Air — a Mamin company",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#DCEBFB",
